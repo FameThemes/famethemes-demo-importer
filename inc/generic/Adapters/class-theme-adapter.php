@@ -18,6 +18,11 @@
 
 namespace FT_Demo_Importer\Adapters;
 
+
+if ( ! defined( 'ABSPATH' ) ) {
+	exit; // Exit if accessed directly.
+}
+
 if ( ! defined( 'ABSPATH' ) ) { exit; }
 
 abstract class Theme_Adapter {

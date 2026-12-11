@@ -1,5 +1,9 @@
 <?php
 
+if ( ! defined( 'ABSPATH' ) ) {
+	exit; // Exit if accessed directly.
+}
+
 add_action( 'tgmpa_register', 'demo_contents_register_required_plugins' );
 
 function demo_contents_register_required_plugins() {

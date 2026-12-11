@@ -30,6 +30,11 @@
 
 namespace FT_Demo_Importer\Jobs;
 
+
+if ( ! defined( 'ABSPATH' ) ) {
+	exit; // Exit if accessed directly.
+}
+
 if ( ! defined( 'ABSPATH' ) ) { exit; }
 
 use FT_Demo_Importer\Studio\Remote_Client;

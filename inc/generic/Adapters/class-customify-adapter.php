@@ -25,6 +25,11 @@
 
 namespace FT_Demo_Importer\Adapters;
 
+
+if ( ! defined( 'ABSPATH' ) ) {
+	exit; // Exit if accessed directly.
+}
+
 if ( ! defined( 'ABSPATH' ) ) { exit; }
 
 require_once __DIR__ . '/class-theme-adapter.php';

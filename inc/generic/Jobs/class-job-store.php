@@ -19,6 +19,11 @@
 
 namespace FT_Demo_Importer\Jobs;
 
+
+if ( ! defined( 'ABSPATH' ) ) {
+	exit; // Exit if accessed directly.
+}
+
 if ( ! defined( 'ABSPATH' ) ) { exit; }
 
 class Job_Store {

@@ -3,13 +3,13 @@ Contributors: famethemes, shrimp2t
 Donate link: https://www.famethemes.com/
 Tags: starter templates, demo import, one-click import, customify, blocksify
 Requires at least: 5.0
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
 Stable tag: trunk
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-From blank install to designer-built WordPress site in one click. Browse starter templates, preview them live, and import the one you love — pages, plugins, palette and typography all in place. Stop fighting setup; start editing copy.
+One-click starter templates for WordPress: browse finished site designs, preview them live, and import the one you love.
 
 == Description ==
 
@@ -108,6 +108,9 @@ The first request fetches the full catalog from the remote Studio (1-3 s dependi
 Yes! Issues + pull requests welcome on the [GitHub repository](https://github.com/FameThemes/famethemes-demo-importer/).
 
 == Changelog ==
+
+= 1.3.2 =
+* Compatible with WordPress 7.2 and PHP 8.6. The importer UI uses core @wordpress/components, so it inherits the 7.2 editor component updates automatically.
 
 = 1.3.1 =
 * Compatible with WordPress 7.1. The importer UI uses core @wordpress/components, so it inherits the 7.1 editor component updates automatically.

@@ -25,6 +25,11 @@
 
 namespace FT_Demo_Importer;
 
+
+if ( ! defined( 'ABSPATH' ) ) {
+	exit; // Exit if accessed directly.
+}
+
 if ( ! defined( 'ABSPATH' ) ) { exit; }
 
 use FT_Demo_Importer\Settings\Options_Store;

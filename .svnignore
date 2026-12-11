@@ -1,9 +1,14 @@
+# Dev/build files excluded from the wordpress.org SVN (release) build.
 /.wordpress-org
 /.git
 /.github
 /node_modules
 /docs
+/src
+/SVN
 
+.env
+.env.example
 .svnignore
 .distignore
 .gitignore
@@ -11,6 +16,9 @@
 .cfg
 deploy.sh
 svn-config.cfg
-/readme.md
-
-/SVN
+package.json
+package-lock.json
+phpcs.xml
+AGENTS.md
+changelog.md
+readme.md

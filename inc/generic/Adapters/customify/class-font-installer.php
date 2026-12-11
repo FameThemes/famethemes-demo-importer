@@ -52,6 +52,11 @@
 
 namespace FT_Demo_Importer\Adapters\Customify;
 
+
+if ( ! defined( 'ABSPATH' ) ) {
+	exit; // Exit if accessed directly.
+}
+
 if ( ! defined( 'ABSPATH' ) ) { exit; }
 
 class Font_Installer {

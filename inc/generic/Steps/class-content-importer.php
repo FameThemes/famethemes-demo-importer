@@ -22,6 +22,11 @@
 
 namespace FT_Demo_Importer\Steps;
 
+
+if ( ! defined( 'ABSPATH' ) ) {
+	exit; // Exit if accessed directly.
+}
+
 if ( ! defined( 'ABSPATH' ) ) { exit; }
 
 class Content_Importer {
